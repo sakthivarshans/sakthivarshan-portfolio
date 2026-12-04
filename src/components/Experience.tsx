@@ -1,6 +1,14 @@
 const Experience = () => {
   const experiences = [
     {
+      title: "Embedded Machine Learning Engineer Intern",
+      company: "Shift Solutions",
+      location: "London, UK",
+      period: "Sep 2026 – Present",
+      description: "Develop and optimize machine learning models for real-world problems, focusing on accuracy, computational efficiency, and reliable performance. Specialize in deploying models on resource-constrained edge devices, enabling low-latency inference with minimal memory and power consumption.",
+      tags: ["Embedded ML", "Edge AI"],
+    },
+    {
       title: "Vice President",
       company: "Code Craft Club",
       location: "Karunya University",
